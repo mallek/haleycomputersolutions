@@ -26,7 +26,7 @@ parts:
   - "Printed emblem: black ring, white dot"
   - "Apple AirTag"
 files:
-  - "Case files on Printables <span class=\"todo\">[COMING SOON]</span>"
+  - "<a href=\"https://www.printables.com/model/1925937-poke-ball-pocket-case-for-adafruit-clue-3xaaa-pack\">Case files on Printables</a>"
   - "<a href=\"https://github.com/kiyoukan/nRF52-go-plus-plus-backup-\">nRF52-go-plus-plus-backup (firmware this is forked from)</a>"
   - "<a href=\"https://www.thingiverse.com/thing:4347306\">Adafruit CLUE Case by wesmat (starting measurements)</a>"
   - "<a href=\"https://learn.adafruit.com/adafruit-clue\">Adafruit CLUE docs</a>"
@@ -131,7 +131,7 @@ The case is one OpenSCAD file. Every measurement is a named number at the top, s
 - **Size.** It is a little bulky, thicker than a phone. I like it that way. It is easy to find in a pocket and easy to hold.
 - **Not losing it.** There is an Apple AirTag inside, so the case shows up in Find My.
 
-The case is printed in PLA. The files are going up on Printables. <span class="todo">[LINK COMING SOON]</span>
+The case is printed in PLA. The files are [on Printables](https://www.printables.com/model/1925937-poke-ball-pocket-case-for-adafruit-clue-3xaaa-pack).
 
 ## What I would change
 
