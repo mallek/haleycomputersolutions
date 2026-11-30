@@ -9,7 +9,7 @@ thumb: assets/img/clue-thumb.jpg
 lead:
   src: assets/img/clue-lead.jpg
   alt: "A red, black and white 3D printed case shaped like a flat Poke Ball, with a small screen showing a sleeping blue creature"
-  caption: "The finished case. The lines across the screen are a crack, and the crack is why the case exists."
+  caption: "The finished case. The lines across the screen are a crack, and the crack is why the case exists. The screen has since been replaced."
 specs:
   - ["Board", "Adafruit CLUE"]
   - ["MCU", "nRF52840"]
@@ -18,7 +18,7 @@ specs:
   - ["Identities", "3, switchable"]
   - ["Case", "about 69 x 96 x 20 mm"]
   - ["Material", "PLA"]
-  - ["Runtime", "2 weeks and counting"]
+  - ["Runtime", "9 days on the first set of cells"]
 parts:
   - "Adafruit CLUE"
   - "3 x AAA holder with switch (Adafruit 727)"
@@ -59,7 +59,7 @@ The CLUE does almost everything on its own.
 | 1.3 inch screen | Status, counters, animations |
 | Button A | Hold 5 seconds: factory reset |
 | Button B | Wake the screen |
-| A and B together | Hold 1.5 seconds: identity menu |
+| A and B together | Hold 1.5 seconds: settings menu |
 | Battery plug | 3 x AAA pack with its own switch |
 
 The CLUE has no battery charger on it, so a rechargeable cell would need a second board. Three AAA cells in a holder with a switch was the simple answer.
@@ -68,7 +68,7 @@ The CLUE has no battery charger on it, so a rechargeable cell would need a secon
 
 The firmware is a fork of an open source Plus+ backup project for nRF52 boards. My changes are the CLUE port and everything on the screen.
 
-- **More than one identity.** The board holds a table of identities, one for each Plus+ in the house. The menu picks one. Switching wipes the saved pairing and restarts, the same as a factory reset on a real unit.
+- **More than one identity.** The board holds a table of identities, one for each Plus+ in the house. The settings menu picks one. Switching wipes the saved pairing and restarts, the same as a factory reset on a real unit.
 - **It presses its own button.** When the game says something is in range, the firmware answers the way a button press would. There is no hardware modification.
 - **Counters.** Caught and fled, on the screen. They live in memory only, so they go back to zero when it restarts.
 - **Animations.** A catch closes a ball and throws stars. A spin flips a disk. A small yellow friend pops up when the game finishes connecting. Each one runs for about two seconds, then the screen goes dark again to save the cells.
@@ -127,7 +127,7 @@ The case is one OpenSCAD file. Every measurement is a named number at the top, s
 
 ## How it carries
 
-- **Battery.** It has run for more than two weeks on one set of AAA cells, and it is still going.
+- **Battery.** The first set of AAA cells lasted 9 days. That was shorter than I wanted, so the firmware got a settings menu with two battery savers: how long the screen stays lit after a press (10 seconds to 2 minutes), and a switch that turns the animations off. It also shuts itself down after 15 minutes with no phone.
 - **Size.** It is a little bulky, thicker than a phone. I like it that way. It is easy to find in a pocket and easy to hold.
 - **Not losing it.** There is an Apple AirTag inside, so the case shows up in Find My.
 
@@ -138,5 +138,4 @@ The case is printed in PLA. The files are [on Printables](https://www.printables
 - A proper pocket for the AirTag. Right now it is tucked in, and the case was not designed around it.
 - A clip for the battery wire. Closing the red tray pushes the slack toward the band, where it can get pinched under a tongue. The clip is modeled and not printed yet.
 - Save the counters so they survive a restart.
-- Replace the cracked screen, now that it has somewhere safe to live.
-- Run one set of cells until it dies, so the runtime is a real number.
+- Run another set of cells until it dies, to see what the battery changes bought.
