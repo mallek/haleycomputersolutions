@@ -27,7 +27,8 @@ parts:
   - "5 M3 heat-set inserts"
   - "M3 screws, nuts and Skadis T-nuts"
   - "6 mm disc magnets and small bar magnets"
-  - "Lazy susan (on its way)"
+  - "10 in bamboo lazy susan (on its way)"
+  - "Links to the bought parts are in What I bought, below"
 files:
   - "<a href=\"https://www.printables.com/model/1051202-ultimate-bit-holder\">Ultimate Bit Holder by Carlos Gonzalez (the tower this started from)</a>"
   - "<a href=\"https://github.com/prusa3d/Prusa-Firmware-Buddy/issues/4254\">Prusa firmware issue 4254 (first layer too low)</a>"
@@ -139,6 +140,20 @@ One more thing about that grip. The two screws sit on the grip's own axis, so tw
 - The magnet rail holds needle files and a knife against the comb below it.
 - Things from the wall fit as they are. The battery holder and the spool hook in the photos are other Skadis prints, not part of this build.
 - One face is open in the photos, so the tray is in reach without lifting the caddy out.
+
+## What I bought
+
+The printed parts are most of the build. This is the rest, with links to the same items on Amazon. These are affiliate links. As an Amazon Associate I earn from qualifying purchases.
+
+- **Filament.** <a href="https://link.amazon/B00IyoXdK" rel="sponsored noopener">Prusament PETG in Prusa Orange</a> for the caps, tray, handle and holders. <a href="https://link.amazon/B0delgJ9Q" rel="sponsored noopener">ELEGOO Rapid PLA Plus</a> in black for the panels and the caddy lid.
+- **Heat-set inserts.** <a href="https://link.amazon/B03EWttG8" rel="sponsored noopener">ruthex M3 x 5.7</a>. The tower takes five.
+- **M3 screws.** An <a href="https://link.amazon/B05msuBsB" rel="sponsored noopener">M3 socket head assortment kit</a>. The tower uses the 8, 10 and 12 mm lengths.
+- **Wood screws.** <a href="https://link.amazon/B0bB9FUox" rel="sponsored noopener">#6 x 1/2 inch pan head, black oxide</a>.
+- **Lazy susan.** A <a href="https://link.amazon/B0bm2TQvX" rel="sponsored noopener">10 inch black bamboo one</a>. It has not arrived yet, so it is not in the photos.
+- **Glue activator.** <a href="https://link.amazon/B03ZCXCD0" rel="sponsored noopener">Stick Fast aerosol activator</a>, to set the CA glue under the magnets.
+- **For the new tabs, not tested yet.** <a href="https://link.amazon/B0cQsiYw3" rel="sponsored noopener">M3 shoulder bolts</a> with a 4 mm shoulder, 6 mm long, plus a <a href="https://link.amazon/B0aGFobNj" rel="sponsored noopener">wave washer kit</a> and a <a href="https://link.amazon/B00UmBW0U" rel="sponsored noopener">flat washer kit</a>.
+
+The magnets are 6 x 1.7 mm discs and 4.5 x 9.5 x 1.7 mm bars. The dowel is from the hardware store.
 
 ## Still to do
 
