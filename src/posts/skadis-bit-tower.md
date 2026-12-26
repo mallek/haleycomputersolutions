@@ -31,6 +31,7 @@ parts:
   - "Links to the bought parts are in What I bought, below"
 files:
   - "<a href=\"https://www.printables.com/model/1051202-ultimate-bit-holder\">Ultimate Bit Holder by Carlos Gonzalez (the tower this started from)</a>"
+  - "<a href=\"https://www.printables.com/model/450444-skadis-t-nut-mounting-system-threaded-for-m3-or-un\">Skadis T-nut mounting system by ORM (the T-nuts the holders hang on)</a>"
   - "<a href=\"https://github.com/prusa3d/Prusa-Firmware-Buddy/issues/4254\">Prusa firmware issue 4254 (first layer too low)</a>"
   - "Printable files <span class=\"todo\">[GOING UP ON PRINTABLES]</span>"
 ---
@@ -46,7 +47,7 @@ Then I saw Carlos Gonzalez's [Ultimate Bit Holder](https://www.printables.com/mo
 - **Six panels.** Each is 110 x 230 x 5 mm with the Skadis slot pattern. The long edges are cut at 30 degrees, so six of them close into a hexagon.
 - **A base and a top ring.** Both have a groove 6 mm deep that the panels stand in. An M3 screw goes through the wall of the cap into the end of every other panel and cuts its own thread there.
 - **A dowel up the middle.** 3/4 inch, from the hardware store.
-- **Holders on T-nuts.** The same M3 T-nut mount I use on the wall. A 40 bit rack, a comb for long bits and files, and a rail of magnets that holds them against the comb. The pocket sizes came from measuring Carlos's holders. The parts are redrawn to fill a face.
+- **Holders on T-nuts.** The same M3 T-nut mount I use on the wall, printed from [ORM's Skadis T-nut model](https://www.printables.com/model/450444-skadis-t-nut-mounting-system-threaded-for-m3-or-un). A 40 bit rack, a comb for long bits and files, and a rail of magnets that holds them against the comb. The pocket sizes came from measuring Carlos's holders. The parts are redrawn to fill a face.
 
 The model is one Fusion 360 script, written with Claude. Every measurement is a named number at the top, so a fix is a number change and a rerun.
 
@@ -152,7 +153,7 @@ The printed parts are most of the build. This is the rest, with links to the sam
 - **Filament.** <a href="https://link.amazon/B00IyoXdK" rel="sponsored noopener">Prusament PETG in Prusa Orange</a> for the caps, tray, handle and holders. <a href="https://link.amazon/B0delgJ9Q" rel="sponsored noopener">ELEGOO Rapid PLA Plus</a> in black for the panels and the caddy lid.
 - **Heat-set inserts.** <a href="https://link.amazon/B03EWttG8" rel="sponsored noopener">ruthex M3 x 5.7</a>. The tower takes five.
 - **M3 screws.** An <a href="https://link.amazon/B05msuBsB" rel="sponsored noopener">M3 socket head assortment kit</a>. The tower uses the 8, 10 and 12 mm lengths.
-- **Wood screws.** <a href="https://link.amazon/B0bB9FUox" rel="sponsored noopener">#6 x 1/2 inch pan head, black oxide</a>.
+- **Wood screws.** <a href="https://link.amazon/B0bB9FUox" rel="sponsored noopener">#6 x 1/2 inch pan head, black oxide</a>, for the screws into the dowel. It needs the pan head there.
 - **Lazy susan.** A <a href="https://link.amazon/B0bm2TQvX" rel="sponsored noopener">10 inch black bamboo one</a>. It has not arrived yet, so it is not in the photos.
 - **Magnets.** <a href="https://link.amazon/B0d030ORh" rel="sponsored noopener">Discs sold as 6 x 2 mm</a> for the rack and the lid, and <a href="https://link.amazon/B0906GLIm" rel="sponsored noopener">bars sold as 10 x 5 x 2 mm</a> for the magnet rail. Mine measure 6 x 1.7 mm and 9.5 x 4.5 x 1.7 mm, and the pockets are drawn for those numbers. Measure yours before you print a holder.
 - **Glue activator.** <a href="https://link.amazon/B03ZCXCD0" rel="sponsored noopener">Stick Fast aerosol activator</a>, to set the CA glue under the magnets.
