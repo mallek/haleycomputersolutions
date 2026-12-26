@@ -56,6 +56,8 @@ The first plan had a solid top with a handle on it. Partway in, I changed my min
 
 So the top became a ring, and the middle became a caddy: a lid with tool holes and bit pockets, the dowel, and a tray at the bottom with a rim. It lifts straight out by the handle. Three turn tabs on the ring swing over the edge of the lid when I want the handle to lift the whole tower.
 
+![The caddy standing on the bench beside the tower: an orange handle on a black lid full of bits, a wooden dowel, and an orange tray at the bottom holding bottles of oil and threadlocker](assets/img/tower-caddy.jpg "The caddy out of the tower: lid, dowel and tray, all on one handle. The shorter first handle is on the bench to the right.")
+
 ## Small prints first
 
 ![On the left, a white hexagonal base on the printer bed. On the right, the same base on the bench with a dowel standing in it and two black pegboard panels in its grooves.](assets/img/tower-mockup.jpg "The first base, in white PLA I had spare. Two panels and the dowel stand in it without help.")
@@ -129,6 +131,8 @@ Each turn tab is a flat piece under a screw head. Turn the tab and the screw tur
 The first handle design was one piece, printed lying down. A round grip lying on the bed only touches it along a thin line, so it needs a brim, and the brim ends up on the part you hold. So the handle became three pieces: two mounts printed on their sides, and a round grip printed standing up, joined by an M3 screw into a heat-set insert at each end.
 
 It looked right and I could not use it. My knuckles hit the bits standing in the lid. The mounts are an inch taller now.
+
+![A side view of the lid with a tall orange handle. The grip sits well above the bits and drivers standing in the lid.](assets/img/tower-handle-tall.jpg "The taller handle. There is room for a hand between the grip and the bits now.")
 
 One more thing about that grip. The two screws sit on the grip's own axis, so twisting the grip in your hand slowly backs one of them out. A drop of threadlocker on the tip of each screw is the fix for now. A key between the grip and the mounts would be the real one.
 
