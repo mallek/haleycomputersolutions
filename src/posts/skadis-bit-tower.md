@@ -154,10 +154,11 @@ The printed parts are most of the build. This is the rest, with links to the sam
 - **M3 screws.** An <a href="https://link.amazon/B05msuBsB" rel="sponsored noopener">M3 socket head assortment kit</a>. The tower uses the 8, 10 and 12 mm lengths.
 - **Wood screws.** <a href="https://link.amazon/B0bB9FUox" rel="sponsored noopener">#6 x 1/2 inch pan head, black oxide</a>.
 - **Lazy susan.** A <a href="https://link.amazon/B0bm2TQvX" rel="sponsored noopener">10 inch black bamboo one</a>. It has not arrived yet, so it is not in the photos.
+- **Magnets.** <a href="https://link.amazon/B0d030ORh" rel="sponsored noopener">Discs sold as 6 x 2 mm</a> for the rack and the lid, and <a href="https://link.amazon/B0906GLIm" rel="sponsored noopener">bars sold as 10 x 5 x 2 mm</a> for the magnet rail. Mine measure 6 x 1.7 mm and 9.5 x 4.5 x 1.7 mm, and the pockets are drawn for those numbers. Measure yours before you print a holder.
 - **Glue activator.** <a href="https://link.amazon/B03ZCXCD0" rel="sponsored noopener">Stick Fast aerosol activator</a>, to set the CA glue under the magnets.
 - **For the new tabs, not tested yet.** <a href="https://link.amazon/B0cQsiYw3" rel="sponsored noopener">M3 shoulder bolts</a> with a 4 mm shoulder, 6 mm long, plus a <a href="https://link.amazon/B0aGFobNj" rel="sponsored noopener">wave washer kit</a> and a <a href="https://link.amazon/B00UmBW0U" rel="sponsored noopener">flat washer kit</a>.
 
-The magnets are 6 x 1.7 mm discs and 4.5 x 9.5 x 1.7 mm bars. The dowel is from the hardware store.
+The dowel is from the hardware store.
 
 ## Still to do
 
