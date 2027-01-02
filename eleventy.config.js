@@ -49,6 +49,9 @@ export default function (eleventyConfig) {
   eleventyConfig.setInputDirectory("src");
   eleventyConfig.setOutputDirectory("_site");
   eleventyConfig.addPassthroughCopy({ "src/assets": "assets" });
+  // Assets are copied as they are. Without this, an .html file under assets
+  // (the standalone explainer pages) would also be built as a template.
+  eleventyConfig.ignores.add("src/assets/**");
 
   eleventyConfig.amendLibrary("md", (md) => md.use(figuresPlugin));
 
