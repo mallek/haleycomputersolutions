@@ -25,7 +25,8 @@ parts:
   - "JST ZH 1.5 mm pigtail"
   - "3D printed case"
 files:
-  - "Case (STL) <span class=\"todo\">[FILE PENDING]</span>"
+  - "<a href=\"../assets/files/pocket-ble-gadget-case.stl\" download>Case body (STL)</a>"
+  - "<a href=\"../assets/files/pocket-ble-gadget-lid.stl\" download>Case lid (STL)</a>"
   - "<a href=\"https://wiki.seeedstudio.com/XIAO_BLE/\">XIAO nRF52840 docs (Seeed)</a>"
 ---
 
@@ -68,7 +69,7 @@ Some events are dark on purpose. They happen too often to be worth a flash.
 
 ## Enclosure
 
-The case is 3D printed in blue. It has one pocket for the cell, one for the XIAO with the USB-C port at the edge, a round seat for the ring, and a slot in the wall for the switch. Outside dimensions are <span class="todo">[W x D x H mm]</span>, printed in <span class="todo">[MATERIAL]</span>.
+The case is 3D printed in blue. It has one pocket for the cell, one for the XIAO with the USB-C port at the edge, a round seat for the ring, and a slot in the wall for the switch. Outside dimensions are <span class="todo">[W x D x H mm]</span>, printed in <span class="todo">[MATERIAL]</span>. The body and the lid are two STL files, both in the Files list.
 
 ## Firmware
 
