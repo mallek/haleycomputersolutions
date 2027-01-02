@@ -188,7 +188,7 @@ After that, ten full reads of the chip showed no bit changing anywhere. That was
 
 The panel is back in the cabinet. Every direction and every button works, and it plays better than it ever has.
 
-![the panel in the cabinet with a table running](placeholder "Photo to come.")
+![The control panel back in the Legends Pinball cabinet with a table running](assets/img/panel-cabinet.jpg "Back in the cabinet, with Monster Bash running.")
 
 ## What I do not know yet
 
