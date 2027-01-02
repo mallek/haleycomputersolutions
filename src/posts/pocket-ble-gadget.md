@@ -16,6 +16,7 @@ specs:
   - ["Battery", "3.7V 400 mAh LiPo"]
   - ["Charging", "USB-C, on the XIAO"]
   - ["Lights", "7 RGB pixels"]
+  - ["Case", "53.4 x 50.4 mm, body 13.0 mm tall, lid 8.6 mm"]
   - ["Runtime", "<span class=\"todo\">[NOT MEASURED]</span>"]
 parts:
   - "Seeed XIAO nRF52840"
@@ -42,7 +43,7 @@ The XIAO nRF52840 does most of the work on its own. It has the radio, a USB-C po
 
 - **Battery.** A 400 mAh cell, the kind sold for small drones. It solders to the two battery pads on the underside of the XIAO, and it charges whenever USB-C is plugged in.
 - **Switch.** A slide switch in series with the red battery lead. Off means off: nothing drains the cell in a drawer.
-- **Light ring.** Seven RGB pixels, six in a circle and one in the middle. It needs power, ground, and one data pin.
+- **Light ring.** Seven RGB pixels, six in a circle and one in the middle. It needs power, ground, and one data pin. The <a href="https://link.amazon/B0j63KTjx" rel="sponsored noopener">7-pixel ring is on Amazon</a>. That is an affiliate link. As an Amazon Associate I earn from qualifying purchases.
 
 ### Wiring
 
@@ -69,7 +70,9 @@ Some events are dark on purpose. They happen too often to be worth a flash.
 
 ## Enclosure
 
-The case is 3D printed in blue. It has one pocket for the cell, one for the XIAO with the USB-C port at the edge, a round seat for the ring, and a slot in the wall for the switch. Outside dimensions are <span class="todo">[W x D x H mm]</span>, printed in <span class="todo">[MATERIAL]</span>. The body and the lid are two STL files, both in the Files list.
+Mine is 3D printed in blue. It has one pocket for the cell, one for the XIAO with the USB-C port at the edge, a round seat for the ring, and a slot in the wall for the switch. The body and the lid are two STL files, both in the Files list. The footprint is 53.4 x 50.4 mm. The body is 13.0 mm tall and the lid is 8.6 mm.
+
+If I printed it again I would use red and white PLA: the bottom half in red with a filament swap for the Poke Ball effect, and the lid in white if you want the colors from the ring to show through.
 
 ## Firmware
 
