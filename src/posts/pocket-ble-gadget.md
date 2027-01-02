@@ -82,7 +82,7 @@ One quirk when flashing: the first upload often fails because the serial port di
 
 ## What I would change
 
+- The reset. It is the biggest pain in this version. It is on the back of the unit and I have to hit it through a hole in the case. I swap between two of these on the same phone, one that my main account always uses and one for my alt, so I reset them a lot. I would find a better way to reset the unit, or make it reset every time it powers up.
 - Measure the runtime. My estimate is somewhere between 16 and 30 hours, which is not a number.
-- <span class="todo">[NOTES after carrying it for a while]</span>
 
 <p class="callout">Next version is already on the bench: the same firmware on a board with a screen.</p>
